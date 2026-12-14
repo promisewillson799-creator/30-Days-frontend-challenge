@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+
+
+
+    </fieldset>
+    <form action="https://httpbin.org/post">
+        <fieldset>
+            <legend>Student Details</legend>
+            <p>
+                <label for="Fullname">Name</label>
+                <input type="Fullname" id="Fullname" name="Fullname" placeholder="john" required>
+
+            </p>
+
+            <p>
+
+                <label for="Email">Email</label>
+                <input type="Email" id="Email" name="Email" placeholder="@john" required>
+
+            </p>
+
+
+
+            <p>
+                <label for="DOB">Date Of Birth</label>
+                <input type="Date" id="Date of Birth" name="DOB" start 1990 end 2004 required>
+            </p>
+
+
+            <p>
+                <label for="password">password</label>
+                <input type="password" id="password" name="password" palceholder="22222">
+            </p>
+
+
+
+            <fieldset>
+                <legend>Gender</legend>
+
+
+                <p>
+                    <input type="radio" id="Male" name="Gender" value="Male">
+                    <label for="Male">Male</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="Female" name="Gender" value="Female">
+                    <label for="Female">Female</label>
+
+                </p>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Course dropdown</legend>
+
+                <p>
+                    <label for="course">Course</label>
+                    <select id="course" name="course" required>
+                        <option value="HTML">HTML</option>
+                        <option value="CSS">CSS</option>
+                        <option value="Javascript">Javascript</option>
+                    </select>
+
+                </p>
+
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Interest</legend>
+
+                <p>
+                    <label for="Coding">coding</label>
+                    <input type="checkbox" id="Coding" name="Coding">
+                </p>
+
+                <p>
+                    <label for="Designs">Designs</label>
+                    <input type="checkbox" id="Designs" name="Designs">
+                </p>
+
+                <p>
+                    <label for="Product Management">Product Management</label>
+                    <input type="checkbox" id="Product Management" name="Product Management">
+                </p>
+
+            </fieldset>
+
+
+
+
+            <p>
+                <label for="comment">Comments</label>
+                <textarea id="Message" name="Comments" rows="4" column="10"
+                    placeholder="Drop your mesage here"> Comments</textarea>
+
+            </p>
+
+            <p>
+
+                <button type="submit">Submit</button>
+            </p>
+
+            <p>
+                <button type="reset">Reset</button>
+            </p>
+
+
+
+    </form>
+</body>
+
+</html>
